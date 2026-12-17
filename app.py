@@ -229,7 +229,10 @@ areas = {
     "Wandsworth": [51.4571, -0.1932],
     "Balham": [51.4433, -0.1525],
     "London Bridge": [51.5051, -0.0860],
-    "Bermondsey": [51.4979, -0.0637]
+    "Bermondsey": [51.4979, -0.0637],
+    "Richmond": [51.4633, -0.3013],
+    "Kew": [51.4770, -0.2850]
+
 
 }
 
@@ -274,7 +277,9 @@ regions = {
 
     "West London": [
         "Fulham",
-        "Notting Hill"
+        "Notting Hill",
+        "Richmond",
+        "Kew"
     ]
 }
 
